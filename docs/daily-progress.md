@@ -12,6 +12,8 @@ This log records only verifiable Assignment 2 workdays. It is not a claim that w
 
 | 27 November 2026 | Guo HouYang — merge, release and final report | Merged [PR 13](https://github.com/Guo7753/student-budget-app/pull/13) into `main` (merge commit `5e762b9`) and published [release v2.0.0](https://github.com/Guo7753/student-budget-app/releases/tag/v2.0.0) as the fixed submission; finalized the group evaluation report, the evidence index and the individual contribution statements. `npm test` passes 22 tests on the merged code. | Submit the report PDF by 4 December 2026; keep the demonstration materials with the submission. |
 
+| 30 November 2026 | Guo HouYang — submission audit | Final compliance and reference audit of the two reports; added the reproducible Q2 benchmark script `tools/calc-benchmark.mjs`; re-checked `npm test` (22 tests), the release tag, the evidence-index links and the report word counts. | Submit the report PDFs by 4 December 2026. |
+
 ## Recording rule
 
 For each future actual workday, add an entry when the work happens. Include the person, backlog/Issue item, concrete result or blocker, direct GitHub evidence, and the next handoff. Do not reconstruct unrecorded days or attribute an action to a member who did not perform it.
