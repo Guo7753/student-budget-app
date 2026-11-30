@@ -4,7 +4,7 @@ This index lists the evidence for the fixed submission (release v2.0.0, merge co
 
 | Requirement or evaluation area | Evidence | Status |
 | --- | --- | --- |
-| Iteration 1 planning and outcome | [Iteration 1 record](assignment-2-iteration-1.md), Issues 4, 8 and 10, PR 11, Actions run | Complete for the recorded increment |
+| Iteration 1 planning, retrospective and outcome | [Iteration 1 record](assignment-2-iteration-1.md) (includes the retrospective and the selected process change), Issues 4, 8 and 10, PR 11, Actions run | Complete for the recorded increment |
 | Iteration 1 review and process measure | Chen's PR 9 review (approved 2026-11-11T15:00:59Z); Shang's review-wait measurement in PR 9 | Complete, with small-sample limitation |
 | Iteration 2 B4 editing | `updateExpense`, browser edit and cancel checks, two edit tests, [PR 11](https://github.com/Guo7753/student-budget-app/pull/11) approved by Li Hao (2026-11-25T14:03:19Z) and merged (2026-11-25T14:56:08Z) | Complete |
 | Q1 note-rendering scenario | Literal `<b>test</b>` browser result on 22 November 2026; `textContent` rendering in `src/app.js` | Complete for one note-rendering pathway |
