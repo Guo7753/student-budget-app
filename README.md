@@ -12,6 +12,7 @@ A small browser-based expense tracker built for the CISE group assessment. The p
 - **Performance scenario:** `node tools/calc-benchmark.mjs` prints the calculation-layer timings reported in the evaluation report.
 - **Evidence:** [docs/assignment-2-evidence-index.md](docs/assignment-2-evidence-index.md) links the requirements, reviewed pull requests, test and CI results, iteration records and measurements. The evaluation report source is [docs/assignment-2-report.md](docs/assignment-2-report.md).
 - **Generative AI:** the course permits AI assistance with disclosure. The team used AI assistance for drafting code and text and remains responsible for the submitted content; the verification path is recorded in the evidence index and the report appendix.
+
 The application has two pages, with a sticky top bar that carries the page tabs and a single expense/income switch:
 
 - **Data** - choose the month from a calendar picker, review the four summary cards and the monthly bar, add an expense or an income, set or clear the budget, and browse the month's records.
@@ -54,7 +55,14 @@ The interface is in English. Data is stored in this browser's `localStorage` onl
 
 ## Run
 
-Install Node.js 18 or later, then from the repository root:
+Install Node.js 18 or later, then clone the repository and start the local server from its root:
+
+```
+git clone https://github.com/Guo7753/student-budget-app.git
+cd student-budget-app
+```
+
+Then:
 
 ```
 npm start
@@ -90,7 +98,7 @@ This uses Node's built-in test runner; 22 tests cover validation, deletion, edit
 
 ## Scope and limitations
 
-The prototype is a personal coursework application. Receipt extraction remains an optional, deferred idea and must always ask the user to confirm extracted fields before saving. Income entry, bank integration, payment, shared accounts, and production handling of personal financial data are excluded. Browser-local storage is convenient for a short project but can be cleared and is not an appropriate production data store. Without income entry, the starting balance must be adjusted manually when money is added.
+The prototype is a personal coursework application. Receipt extraction remains an optional, deferred idea and must always ask the user to confirm extracted fields before saving. Expense and income records are both supported, but the two are deliberately separate: income adds to the balance only and never changes the budget. Bank integration, payment, shared accounts and production handling of personal financial data are excluded. Browser-local storage is convenient for a short project but can be cleared and is not an appropriate production data store.
 
 ## Reuse and AI disclosure
 
